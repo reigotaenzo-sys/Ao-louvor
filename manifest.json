@@ -1,1 +1,1 @@
-{"name":"AΩ Louvor","short_name":"AΩ Louvor","start_url":"./","display":"standalone","background_color":"#0b1026","theme_color":"#403e8c","icons":[{"src":"logo.png","sizes":"1248x1248","type":"image/png"}]}
+{"name": "AΩ Louvor", "short_name": "AΩ Louvor", "start_url": "./", "display": "standalone", "background_color": "#0b1026", "theme_color": "#403e8c", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
